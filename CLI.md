@@ -71,3 +71,30 @@ Usage: downloadstation|dl [options] <method>
     $ syno downloadstation|dl listTasks --payload '{"limit":1}'
     $ syno downloadstation|dl getTasksInfo --pretty --payload '{"id":"task_id"}'
 ```
+
+# Examples
+
+## Without a configuration file
+
+```bash
+$ syno fs getFileStationInfo --url https://admin:synology@demo.synology.com:5001 --pretty
+```
+
+## With a configuration file
+
+```yaml
+
+# Example config file, by default it should be located at:
+# ~/.syno/config.conf
+
+url:
+  protocol: https
+  host: localhost
+  port: 5001
+  account: admin
+  passwd: password
+```
+
+```bash
+$ syno fs getFileStationInfo --pretty
+```
