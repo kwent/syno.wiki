@@ -13,5 +13,5 @@ See [Synology Development Tool](https://www.synology.com/en-us/support/developer
 
 # API's Documentation
 
-- [DownloadStation API](https://github.com/JimRobs/syno/wiki/Download-Station-API)
 - [FileStation API](https://github.com/JimRobs/syno/wiki/File-Station-API)
+- [DownloadStation API](https://github.com/JimRobs/syno/wiki/Download-Station-API)
