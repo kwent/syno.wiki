@@ -10,3 +10,8 @@ Simple Node.js wrapper and CLI for Synology DSM REST API.
 ![Synology Development Tool](https://www.synology.com/img/support/developer/banner.png)
 
 See [Synology Development Tool](https://www.synology.com/en-us/support/developer#tool).
+
+# API's Documentation
+
+- [DownloadStation API](https://github.com/JimRobs/syno/wiki/Download-Station-API)
+- [FileStation API](https://github.com/JimRobs/syno/wiki/File-Station-API)
