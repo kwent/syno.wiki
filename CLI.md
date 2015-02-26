@@ -17,11 +17,13 @@ Usage: syno [options]
 
     filestation|fs [options] <method>  DSM File Station API
     downloadstation|dl [options] <method>  DSM Download Station API
+    audiostation|as [options] <method>  DSM Audio Station API
 
   Examples:
 
     $ syno filestation|fs getFileStationInfo
     $ syno downloadstation|dl getDownloadStationInfo
+    $ syno audiostation|as getAudioStationInfo
 ```
 
 ## File Station command
@@ -70,6 +72,30 @@ Usage: downloadstation|dl [options] <method>
     $ syno downloadstation|dl listTasks
     $ syno downloadstation|dl listTasks --payload '{"limit":1}'
     $ syno downloadstation|dl getTasksInfo --pretty --payload '{"id":"task_id"}'
+```
+
+## Audio Station command
+
+```
+$ syno as --help
+Usage: audiostation|as [options] <method>
+
+  DSM Audio Station API
+
+  Options:
+
+    -h, --help               output usage information
+    -c, --config <path>      DSM configuration file. Default to ~/.syno/config.yaml
+    -u, --url <url>          DSM URL. Default to https://admin:password@localhost:5001
+    -p, --payload <payload>  JSON Payload
+    -P, --pretty             Prettyprint JSON Output
+    -d, --debug              Enabling Debugging Output
+
+  Examples:
+
+    $ syno audiostation|as listSongs --payload '{"limit":1}'
+    $ syno audiostation|as listAlbums
+    $ syno audiostation|as searchSong --payload '{"title":"victoria"}'
 ```
 
 # Examples
