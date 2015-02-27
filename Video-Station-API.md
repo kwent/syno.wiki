@@ -17,6 +17,10 @@ Provide Video Station information.
 |:--------------|:--------------|:---------------:|
 | `getVideoStationInfo(callback)` | Provide Video Station information | - |
 
+### SYNO.VideoStation.Video
+
+TO DOCUMENT
+
 ### SYNO.VideoStation.Movie
 
 #### Description
@@ -117,3 +121,51 @@ Provide Video Station TV Recordings methods.
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
 | `editTVRecording(params, callback)` | Edit a TV recording | ? |
+
+### SYNO.VideoStation.Collection
+
+TO DOCUMENT
+
+### SYNO.VideoStation.Metadata
+
+TO DOCUMENT
+
+### SYNO.VideoStation.Poster
+
+TO DOCUMENT
+
+### SYNO.VideoStation.Rating
+
+TO DOCUMENT
+
+### SYNO.VideoStation.Streaming
+
+TO DOCUMENT
+
+### SYNO.VideoStation.PluginSearch
+
+TO DOCUMENT
+
+### SYNO.VideoStation.AudioTrack
+
+TO DOCUMENT
+
+### SYNO.VideoStation.Folder
+
+TO DOCUMENT
+
+### SYNO.VideoStation.WatchStatus
+
+TO DOCUMENT
+
+### SYNO.VideoStation.Library
+
+#### Description
+
+Provide Video Station Libraries methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listLibraries(params, callback)` | List Libraries | - |
