@@ -35,4 +35,24 @@ Provide Video Station Movies methods.
 
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
-| `edit(params, callback)` | Edit a movie | ? |
+| `editMovie(params, callback)` | Edit a movie | ? |
+
+### SYNO.VideoStation.TVShow
+
+#### Description
+
+Provide Video Station TVShows methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listTVShows(params, callback)` | List TV shows | - |
+| `searchTVShow(params, callback)` | Search a TV Show | `title` |
+| `getTVShowInfo(params, callback)` | Get information about a TV Show | `id` |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `editTVShow(params, callback)` | Edit a TV Show | ? |
