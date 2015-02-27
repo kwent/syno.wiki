@@ -97,3 +97,23 @@ Provide Video Station Home Video methods.
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
 | `editHomeVideo(params, callback)` | Edit a Home video | ? |
+
+### SYNO.VideoStation.TVRecording
+
+#### Description
+
+Provide Video Station TV Recordings methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listTVRecordings(params, callback)` | List TV recordings | - |
+| `searchTVRecording(params, callback)` | Search a TV recording | `title` |
+| `getTVRecordingInfo(params, callback)` | Get information about a TV recording | `id` |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `editTVRecording(params, callback)` | Edit a TV recording | ? |
