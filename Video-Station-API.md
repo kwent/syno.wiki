@@ -28,4 +28,4 @@ Provide Video Station Movies methods.
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
 | `listMovies(params, callback)` | List movies | - |
-| `searchMovie(params, callback)` | List movies | `title` |
+| `searchMovie(params, callback)` | Search a movie | `title` |
