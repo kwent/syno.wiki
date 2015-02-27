@@ -30,3 +30,9 @@ Provide Video Station Movies methods.
 | `listMovies(params, callback)` | List movies | - |
 | `searchMovie(params, callback)` | Search a movie | `title` |
 | `getMovieInfo(params, callback)` | Get information about a movie | `id` |
+
+TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `edit(params, callback)` | Edit a movie | ? |
