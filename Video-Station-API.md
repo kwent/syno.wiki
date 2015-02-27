@@ -77,3 +77,23 @@ Provide Video Station TV Show Episodes methods.
 |:--------------|:--------------|:---------------:|
 | `editTVShowEpisode(params, callback)` | Edit a TV Show episode | ? |
 | `editADVTVShowEpisode(params, callback)` | ? | ? |
+
+### SYNO.VideoStation.HomeVideo
+
+#### Description
+
+Provide Video Station Home Video methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listHomeVideos(params, callback)` | List Home videos | - |
+| `searchHomeVideo(params, callback)` | Search a Home video | `title` |
+| `getHomeVideoInfo(params, callback)` | Get information about a Home video | `id` |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `editHomeVideo(params, callback)` | Edit a Home video | ? |
