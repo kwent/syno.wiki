@@ -16,3 +16,16 @@ Provide Video Station information.
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
 | `getVideoStationInfo(callback)` | Provide Video Station information | - |
+
+### SYNO.VideoStation.Movie
+
+#### Description
+
+Provide Video Station Movies methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listMovies(params, callback)` | List movies | - |
+| `searchMovie(params, callback)` | List movies | `title` |
