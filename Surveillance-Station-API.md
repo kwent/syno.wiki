@@ -35,6 +35,12 @@ This API provides a set of methods to acquire camera-related information and to 
 | `enableCamera(params, callback)` | Enable cameras | `cameraId` |
 | `disableCamera(params, callback)` | Disable cameras | `cameraId` |
 
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getCameraSnapshot(params, callback)` | Get the up-to-date snapshot of the selected camera in JPEG format | `cameraId` |
+
 ### SYNO.SurveillanceStation.PTZ
 
 #### Description
