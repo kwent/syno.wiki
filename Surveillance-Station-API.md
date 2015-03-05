@@ -125,15 +125,15 @@ This API provides methods to get information about user-defined E-Maps.
 
 ### SYNO.SurveillanceStation.Streaming
 
-NO IMPLEMENTED
+NOT IMPLEMENTED
 
 ### SYNO.SurveillanceStation.AudioStream
 
-NO IMPLEMENTED
+NOT IMPLEMENTED
 
 ### SYNO.SurveillanceStation.VideoStream
 
-NO IMPLEMENTED
+NOT IMPLEMENTED
 
 ### SYNO.SurveillanceStation.Notification
 
