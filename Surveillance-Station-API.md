@@ -59,7 +59,15 @@ This API provides a set of methods to execute PTZ action, and to acquire PTZ rel
 
 ### SYNO.SurveillanceStation.ExternalRecording
 
-TO DOCUMENT
+#### Description
+
+This API provides methods to start or stop external recording of a camera.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `recordCamera(params, callback)` | Start or stop external recording | `cameraId` `action` |
 
 ### SYNO.SurveillanceStation.Event
 
