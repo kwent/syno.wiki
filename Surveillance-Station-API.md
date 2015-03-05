@@ -119,16 +119,24 @@ This API provides methods to get information about user-defined E-Maps.
 
 ### SYNO.SurveillanceStation.Streaming
 
-TO DOCUMENT
+NO IMPLEMENTED
 
 ### SYNO.SurveillanceStation.AudioStream
 
-TO DOCUMENT
+NO IMPLEMENTED
 
 ### SYNO.SurveillanceStation.VideoStream
 
-TO DOCUMENT
+NO IMPLEMENTED
 
 ### SYNO.SurveillanceStation.Notification
 
-TO DOCUMENT
+#### Description
+
+This API provides a method to get authorized token of DS, and user can register push service by this token.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getNotificationRegisterToken(params, callback)` | Get the authorized token of DS | - |
