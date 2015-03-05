@@ -16,3 +16,6 @@ See [Synology Development Tool](https://www.synology.com/en-us/support/developer
 - [Authentication API](https://github.com/JimRobs/syno/wiki/Authentication-API)
 - [FileStation API](https://github.com/JimRobs/syno/wiki/File-Station-API)
 - [DownloadStation API](https://github.com/JimRobs/syno/wiki/Download-Station-API)
+- [AudioStation API](https://github.com/JimRobs/syno/wiki/Audio-Station-API)
+- [VideoStation API](https://github.com/JimRobs/syno/wiki/Video-Station-API)
+- [SurveillanceStation API](https://github.com/JimRobs/syno/wiki/Surveillance-Station-API)
