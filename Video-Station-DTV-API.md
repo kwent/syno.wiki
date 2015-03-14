@@ -7,7 +7,25 @@ The `syno` object uses the `dtv` (or `videoStationDTV` alias) property to intera
 
 ### SYNO.DTV.ChannelScan
 
-TO DOCUMENT
+#### Description
+
+Provide Channels scan methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `startChannelScan(params, callback)` | Start channels scan | - |
+| `stopChannelScan(params, callback)` | Stop channels scan | - |
+| `statusChannelScan(params, callback)` | Get channels scan status | - |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getcountry(params, callback)` | ? | ? |
+| `getregion(params, callback)` | ? | ? |
+| `getconfig(params, callback)` | ? | ? |
 
 ### SYNO.DTV.DVBSScan
 
