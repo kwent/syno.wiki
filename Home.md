@@ -18,4 +18,5 @@ See [Synology Development Tool](https://www.synology.com/en-us/support/developer
 - [DownloadStation API](https://github.com/JimRobs/syno/wiki/Download-Station-API)
 - [AudioStation API](https://github.com/JimRobs/syno/wiki/Audio-Station-API)
 - [VideoStation API](https://github.com/JimRobs/syno/wiki/Video-Station-API)
+- [VideoStation DTV API](https://github.com/JimRobs/syno/wiki/Video-Station-DTV-API)
 - [SurveillanceStation API](https://github.com/JimRobs/syno/wiki/Surveillance-Station-API)
