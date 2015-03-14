@@ -29,7 +29,34 @@ Provide Channels scan methods.
 
 ### SYNO.DTV.DVBSScan
 
-TO DOCUMENT
+#### Description
+
+Provide DVB scan methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `startDVBSScan(params, callback)` | Start DVB scan | - |
+| `stopDVBSScan(params, callback)` | Stop DVB scan | - |
+| `statusDVBSScan(params, callback)` | Get DVB scan status | - |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getconfig(params, callback)` | ? | ? |
+| `get_satellite(params, callback)` | ? | ? |
+| `create_satellite(params, callback)` | ? | ? |
+| `edit_satellite(params, callback)` | ? | ? |
+| `delete_satellite(params, callback)` | ? | ? |
+| `get_lnb(params, callback)` | ? | ? |
+| `create_lnb(params, callback)` | ? | ? |
+| `edit_lnb(params, callback)` | ? | ? |
+| `delete_lnb(params, callback)` | ? | ? |
+| `get_tp(params, callback)` | ? | ? |
+| `get_tp_default(params, callback)` | ? | ? |
+| `save_tp(params, callback)` | ? | ? |
 
 ### SYNO.DTV.Channel
 
