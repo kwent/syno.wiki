@@ -114,9 +114,16 @@ Provide DTV schedules methods.
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
 | `create(params, callback)` | ? | ? |
-| `create(params, callback)` | ? | ? |
-| `create(params, callback)` | ? | ? |
-
+| `delete(params, callback)` | ? | ? |
+| `delete_passed(params, callback)` | ? | ? |
+| `create_repeat(params, callback)` | ? | ? |
+| `getinfo_repeat(params, callback)` | ? | ? |
+| `edit_repeat(params, callback)` | ? | ? |
+| `delete_repeat(params, callback)` | ? | ? |
+| `getinfo_userdefine(params, callback)` | ? | ? |
+| `create_userdefine(params, callback)` | ? | ? |
+| `edit_userdefine(params, callback)` | ? | ? |
+| `delete_userdefine(params, callback)` | ? | ? |
 
 ### SYNO.DTV.Status
 
