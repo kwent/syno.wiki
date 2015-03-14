@@ -60,7 +60,23 @@ Provide DVB scan methods.
 
 ### SYNO.DTV.Channel
 
-TO DOCUMENT
+#### Description
+
+Provide DTV channels methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listDTVChannels(params, callback)` | List DTV channels | - |
+| `getDTVChannelsInfo(params, callback)` | Get DTV channels information | - |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `delete_all_channels(params, callback)` | ? | ? |
+| `edit(params, callback)` | ? | ? |
 
 ### SYNO.DTV.Program
 
