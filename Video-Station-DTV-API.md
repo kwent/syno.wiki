@@ -80,7 +80,20 @@ Provide DTV channels methods.
 
 ### SYNO.DTV.Program
 
-TO DOCUMENT
+Provide DTV programs methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listDTVPrograms(params, callback)` | Start channels scan | - |
+| `searchDTVProgram(params, callback)` | Stop channels scan | `title` |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `update(params, callback)` | ? | ? |
 
 ### SYNO.DTV.Schedule
 
