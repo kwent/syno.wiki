@@ -127,20 +127,62 @@ Provide DTV schedules methods.
 
 ### SYNO.DTV.Status
 
-TO DOCUMENT
+#### Description
+
+Provide DTV status methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getDTVStatusInfo(params, callback)` | Get DTV status information | - |
 
 ### SYNO.DTV.Controller
 
-TO DOCUMENT
+#### Description
+
+Provide DTV controller methods.
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getchannel(params, callback)` | ? | ? |
+| `setchannel(params, callback)` | ? | ? |
 
 ### SYNO.DTV.Streaming
 
-TO DOCUMENT
+#### Description
+
+Provide DTV streaming methods.
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `open(params, callback)` | ? | ? |
+| `stream(params, callback)` | ? | ? |
+| `close(params, callback)` | ? | ? |
 
 ### SYNO.DTV.Statistic
 
-TO DOCUMENT
+#### Description
+
+Provide DTV statistics methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getDTVStatisticsInfo(params, callback)` | Get DTV statistics information | - |
 
 ### SYNO.DTV.Tuner
 
-TO DOCUMENT
+Provide DTV tuners methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listDTVTuners(params, callback)` | List DTV tuners | - |
+| `getDTVTunerInfo(params, callback)` | Get DTV tuners information | - |
