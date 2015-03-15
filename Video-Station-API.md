@@ -193,23 +193,92 @@ Provide Video Station Rating methods.
 
 ### SYNO.VideoStation.Streaming
 
-TO DOCUMENT
+#### Description
+
+Provide Video Station Streaming methods.
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `open(params, callback)` | ? | - |
+| `stream(params, callback)` | ? | - |
+| `close(params, callback)` | ? | - |
 
 ### SYNO.VideoStation.PluginSearch
 
-TO DOCUMENT
+#### Description
+
+Provide Video Station PluginSearch methods.
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `start(params, callback)` | ? | - |
+| `stop(params, callback)` | ? | - |
+| `list(params, callback)` | ? | - |
+| `query(params, callback)` | ? | - |
+
+### SYNO.VideoStation.Subtitle
+
+#### Description
+
+Provide Video Station Subtitle methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listSubtitles(params, callback)` | List subtitles | - |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `get(params, callback)` | ? | ? |
 
 ### SYNO.VideoStation.AudioTrack
 
-TO DOCUMENT
+#### Description
+
+Provide Video Station audio tracks methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listAudioTracks(params, callback)` | List audio tracks | `id` |
 
 ### SYNO.VideoStation.Folder
 
-TO DOCUMENT
+#### Description
+
+Provide Video Station folders methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listFolders(params, callback)` | List folders | - |
 
 ### SYNO.VideoStation.WatchStatus
 
-TO DOCUMENT
+#### Description
+
+Provide Video Station watch status methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getWatchStatusInfo(params, callback)` | Get watch status info | - |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `setinfo(params, callback)` | ? | ? |
 
 ### SYNO.VideoStation.Library
 
