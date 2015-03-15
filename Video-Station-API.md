@@ -124,19 +124,72 @@ Provide Video Station TV Recordings methods.
 
 ### SYNO.VideoStation.Collection
 
-TO DOCUMENT
+#### Description
+
+Provide Video Station Collection methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listCollections(params, callback)` | List collections | - |
+| `searchCollection(params, callback)` | Search a collection | `title` |
+| `getCollectionInfo(params, callback)` | Get information about a collection | `id` |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `video_list(params, callback)` | ? | ? |
+| `video_getinfo(params, callback)` | ? | ? |
+| `create(params, callback)` | ? | ? |
+| `delete(params, callback)` | ? | ? |
+| `edit(params, callback)` | ? | ? |
+| `addvideo(params, callback)` | ? | ? |
+| `deletevideo(params, callback)` | ? | ? |
 
 ### SYNO.VideoStation.Metadata
 
-TO DOCUMENT
+#### Description
+
+Provide Video Station Metadata methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `listMetadatas(params, callback)` | List metadatas | - |
 
 ### SYNO.VideoStation.Poster
 
-TO DOCUMENT
+#### Description
+
+Provide Video Station Poster methods.
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getimage(params, callback)` | ? | ? |
+| `setimage(params, callback)` | ? | ? |
 
 ### SYNO.VideoStation.Rating
 
-TO DOCUMENT
+#### Description
+
+Provide Video Station Rating methods.
+
+#### Methods
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `getRatingInfo(params, callback)` | List ratings | - |
+
+#### TODO: Missing Methods to implements
+
+| Method Name   | Description   | Required params |
+|:--------------|:--------------|:---------------:|
+| `updateinfo(params, callback)` | ? | ? |
 
 ### SYNO.VideoStation.Streaming
 
