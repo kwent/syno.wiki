@@ -272,7 +272,7 @@ Provide Video Station watch status methods.
 
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
-| `getWatchStatusInfo(params, callback)` | Get watch status info | - |
+| `getWatchStatusInfo(params, callback)` | Get watch status info of a movie | `id` |
 
 #### TODO: Missing Methods to implements
 
