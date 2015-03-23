@@ -179,17 +179,12 @@ Provide Video Station Poster methods.
 
 Provide Video Station Rating methods.
 
-#### Methods
-
-| Method Name   | Description   | Required params |
-|:--------------|:--------------|:---------------:|
-| `getRatingInfo(params, callback)` | List ratings | - |
-
 #### TODO: Missing Methods to implements
 
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
-| `updateinfo(params, callback)` | ? | ? |
+| `getRatingInfo(params, callback)` | ? | ? |
+| `updateRatingInfo(params, callback)` | ? | ? |
 
 ### SYNO.VideoStation.Streaming
 
