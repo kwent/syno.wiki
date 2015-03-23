@@ -158,7 +158,7 @@ Provide Video Station Metadata methods.
 
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
-| `listMetadatas(params, callback)` | List metadatas | - |
+| `listMetadatas(params, callback)` | List metadatas | `id` |
 
 ### SYNO.VideoStation.Poster
 
@@ -225,7 +225,7 @@ Provide Video Station Subtitle methods.
 
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
-| `listSubtitles(params, callback)` | List subtitles | - |
+| `listSubtitles(params, callback)` | List subtitles | `id` |
 
 #### TODO: Missing Methods to implements
 
@@ -243,7 +243,7 @@ Provide Video Station audio tracks methods.
 
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
-| `listAudioTracks(params, callback)` | List audio tracks | `id` |
+| `listAudioTracks(params, callback)` | List audio tracks of a media | `id` |
 
 ### SYNO.VideoStation.Folder
 
@@ -267,7 +267,7 @@ Provide Video Station watch status methods.
 
 | Method Name   | Description   | Required params |
 |:--------------|:--------------|:---------------:|
-| `getWatchStatusInfo(params, callback)` | Get watch status info of a movie | `id` |
+| `getWatchStatusInfo(params, callback)` | Get watch status info of a media | `id` |
 
 #### TODO: Missing Methods to implements
 
