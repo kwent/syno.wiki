@@ -1,4 +1,4 @@
-# Syno Wiki
+# Syno
 
 Simple Node.js wrapper and CLI for Synology DSM REST API.
 
@@ -11,7 +11,8 @@ Simple Node.js wrapper and CLI for Synology DSM REST API.
 
 See [Synology Development Tool](https://www.synology.com/en-us/support/developer#tool).
 
-# API's Documentation
+## Wiki
+### API's Documentation
 
 - [Authentication API](https://github.com/JimRobs/syno/wiki/Authentication-API)
 - [FileStation API](https://github.com/JimRobs/syno/wiki/File-Station-API)
@@ -20,3 +21,7 @@ See [Synology Development Tool](https://www.synology.com/en-us/support/developer
 - [VideoStation API](https://github.com/JimRobs/syno/wiki/Video-Station-API)
 - [VideoStation DTV API](https://github.com/JimRobs/syno/wiki/Video-Station-DTV-API)
 - [SurveillanceStation API](https://github.com/JimRobs/syno/wiki/Surveillance-Station-API)
+
+### CLI
+
+- [CLI](https://github.com/JimRobs/syno/wiki/CLI)
