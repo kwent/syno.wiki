@@ -11,7 +11,13 @@ $ syno --help
   Options:
 
     -h, --help                       output usage information
-    -V, --version                    output the version number
+    -c, --config <path>              DSM configuration file. Default to ~/.syno/config.yaml
+    -u, --url <url>                  DSM URL. Default to https://admin:password@localhost:5001
+    -p, --payload <payload>          JSON Payload
+    -P, --pretty                     Prettyprint JSON Output
+    -d, --debug                      Enabling Debugging Output
+    -a, --api <version>              DSM API Version. Default to 6.0
+    -i, --ignore-certificate-errors  Ignore certificate errors
 
   Commands:
 
