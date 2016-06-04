@@ -4,7 +4,7 @@
 
 ```
 $ syno --help
-Usage: syno [options]
+  Usage: syno [options]
 
   Synology Rest API Command Line
 
@@ -26,70 +26,102 @@ Usage: syno [options]
     $ syno audiostation|as getAudioStationInfo
 ```
 
+## DSM command
+
+```
+$ syno fs --help
+  Usage: diskstationmanager|dsm [options] <method>
+
+  DSM API
+
+  Options:
+
+    -h, --help                       output usage information
+    -c, --config <path>              DSM configuration file. Default to ~/.syno/config.yaml
+    -u, --url <url>                  DSM URL. Default to https://admin:password@localhost:5001
+    -p, --payload <payload>          JSON Payload
+    -P, --pretty                     Prettyprint JSON Output
+    -d, --debug                      Enabling Debugging Output
+    -a, --api <version>              DSM API Version. Default to 6.0
+    -i, --ignore-certificate-errors  Ignore certificate errors
+
+  Examples:
+
+    $ syno diskstationmanager|dsm startFindme
+    $ syno diskstationmanager|dsm getInfo --pretty'
+    $ syno diskstationmanagercore|dsm listUsers
+    $ syno diskstationmanagercore|dsm listPackages
+```
 ## File Station command
 
 ```
 $ syno fs --help
-Usage: filestation|fs [options] <method>
+  Usage: filestation|fs [options] <method>
 
   DSM File Station API
 
   Options:
 
-    -h, --help               output usage information
-    -c, --config <path>      DSM configuration file. Default to ~/.syno/auth.yaml
-    -u, --url <url>          DSM URL. Default to https://admin:password@localhost:5001
-    -p, --payload <payload>  JSON Payload
-    -P, --pretty             Prettyprint JSON Output
-    -d, --debug              Enabling Debugging Output
+    -h, --help                       output usage information
+    -c, --config <path>              DSM configuration file. Default to ~/.syno/config.yaml
+    -u, --url <url>                  DSM URL. Default to https://admin:password@localhost:5001
+    -p, --payload <payload>          JSON Payload
+    -P, --pretty                     Prettyprint JSON Output
+    -d, --debug                      Enabling Debugging Output
+    -a, --api <version>              DSM API Version. Default to 6.0
+    -i, --ignore-certificate-errors  Ignore certificate errors
 
   Examples:
 
-    $ syno filestation|fs listSharedFolders
-    $ syno filestation|fs listFiles --pretty --payload '{"folder_path":"/path/to/folder"}'
+    $ syno filestation|fs listSharings
+    $ syno filestation|fs list --pretty --payload '{"folder_path":"/path/to/folder"}'
 ```
 
 ## Download Station command
 
 ```
 $ syno dl --help
-Usage: downloadstation|dl [options] <method>
+  Usage: downloadstation|dl [options] <method>
 
   DSM Download Station API
 
   Options:
 
-    -h, --help               output usage information
-    -c, --config <path>      DSM configuration file. Default to ~/.syno/auth.yaml
-    -u, --url <url>          DSM URL. Default to https://admin:password@localhost:5001
-    -p, --payload <payload>  JSON Payload
-    -P, --pretty             Prettyprint JSON Output
-    -d, --debug              Enabling Debugging Output
+    -h, --help                       output usage information
+    -c, --config <path>              DSM configuration file. Default to ~/.syno/config.yaml
+    -u, --url <url>                  DSM URL. Default to https://admin:password@localhost:5001
+    -p, --payload <payload>          JSON Payload
+    -P, --pretty                     Prettyprint JSON Output
+    -d, --debug                      Enabling Debugging Output
+    -a, --api <version>              DSM API Version. Default to 6.0
+    -i, --ignore-certificate-errors  Ignore certificate errors
 
   Examples:
 
     $ syno downloadstation|dl createTask --payload '{"uri":"magnet|ed2k|ftp(s)|http(s)://link"}'
     $ syno downloadstation|dl listTasks
     $ syno downloadstation|dl listTasks --payload '{"limit":1}'
-    $ syno downloadstation|dl getTasksInfo --pretty --payload '{"id":"task_id"}'
+    $ syno downloadstation|dl getInfoTask --pretty --payload '{"id":"task_id"}'
 ```
 
 ## Audio Station command
 
 ```
 $ syno as --help
-Usage: audiostation|as [options] <method>
+  Usage: audiostation|as [options] <method>
 
   DSM Audio Station API
 
   Options:
 
-    -h, --help               output usage information
-    -c, --config <path>      DSM configuration file. Default to ~/.syno/config.yaml
-    -u, --url <url>          DSM URL. Default to https://admin:password@localhost:5001
-    -p, --payload <payload>  JSON Payload
-    -P, --pretty             Prettyprint JSON Output
-    -d, --debug              Enabling Debugging Output
+    -h, --help                       output usage information
+    -c, --config <path>              DSM configuration file. Default to ~/.syno/config.yaml
+    -u, --url <url>                  DSM URL. Default to https://admin:password@localhost:5001
+    -p, --payload <payload>          JSON Payload
+    -P, --pretty                     Prettyprint JSON Output
+    -d, --debug                      Enabling Debugging Output
+    -a, --api <version>              DSM API Version. Default to 6.0
+    -i, --ignore-certificate-errors  Ignore certificate errors
 
   Examples:
 
@@ -103,7 +135,7 @@ Usage: audiostation|as [options] <method>
 ## Without a configuration file
 
 ```bash
-$ syno fs getFileStationInfo --url https://admin:synology@demo.synology.com:5001 --pretty
+$ syno fs getInfo --url https://admin:synology@demo.synology.com:5001 --pretty
 ```
 
 ## With a configuration file
@@ -122,5 +154,5 @@ url:
 ```
 
 ```bash
-$ syno fs getFileStationInfo --pretty
+$ syno fs geInfo --pretty
 ```
