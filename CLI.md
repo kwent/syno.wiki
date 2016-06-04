@@ -10,8 +10,13 @@ Usage: syno [options]
 
   Options:
 
-    -h, --help           output usage information
-    -V, --version        output the version number
+    -h, --help                       output usage information
+    -V, --version                    output the version number
+    -c, --config <path>              DSM Configuration file. Default to ~/.syno/config.yaml
+    -u, --url <url>                  DSM URL. Default to https://admin:password@localhost:5001
+    -d, --debug                      Enabling Debugging Output
+    -a, --api <version>              DSM API Version. Default to 6.0
+    -i, --ignore-certificate-errors  Ignore certificate errors
 
   Commands:
 
