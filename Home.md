@@ -1,3 +1,5 @@
+**_This documentation is deprecated starting version >= 2.0.0_**
+
 # Syno
 
 Simple Node.js wrapper and CLI for Synology DSM REST API.
